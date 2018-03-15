@@ -23,3 +23,8 @@
 
 **->setCanvasesPrice($fields, $canvas_id, $id = null);**
 - _Описание:_ Тоже самое, но с таблицей canvases_dealer_price
+
+# Примечание
+**$fields**
+- _Описание:_ Значения как в базе данных, в виде массива или объекта.
+- _Например для цены компонентов:_ ['user_id' => 1, 'component_id' => 1, 'value' => 1, 'type' => 1]
