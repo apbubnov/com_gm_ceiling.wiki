@@ -3,6 +3,10 @@
 **->getDealerInfo($id = null)**
 - _Описание:_ Возвращает значения таблицы dealer_info + к user добавляет значения из этой таблицы, то есть можно вызвать $user->dealer_components_margin
 - _Возвращает:_ object [id, dealer_canvases_margin, dealer_components_margin, dealer_mounting_margin, gm_canvases_margin, gm_components_margin, gm_mounting_margin, dealer_id, discount, change_time, update_check]
+- _Например:_ 
+$user = JFactory::getUser(); 
+$user->getDealerInfo(); 
+$MarginCanvasesGM = $user->gm_canvases_margin;
 
 
 **->setDealerInfo($fields, $id = null)**
