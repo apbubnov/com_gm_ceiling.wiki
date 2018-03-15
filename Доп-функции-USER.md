@@ -17,7 +17,7 @@
 **->setComponentsPrice($fields, $component_id, $id = null);**
 - _Описание:_ Создает или изменяет строку таблицы components_dealer_price + к user добавляет объект ->ComponentsPrice
 - _Возвращает:_ Если успешно, то ->ComponentsPrice, иначе null
-
+- _Например:_ JFactory::getUser()->setComponentsPrice(["value" => 100, "type" => 1], 1);
 
 **->getCanvasesPrice($id = null);**
 
