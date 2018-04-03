@@ -28,6 +28,17 @@
 **->setCanvasesPrice($fields, $canvas_id, $id = null);**
 - _Описание:_ Тоже самое, но с таблицей canvases_dealer_price
 
+**->getFunctionComponentsPrice($function = null, $id = null);**
+- _Описание:_ Возвращает стоимость компонентов или компонента
+- _Возвращает:_ [0 => object ['price', 'component_id'], [...], ...] или (object) ['price']
+- _Например:_ 
+  - $user = JFactory::getUser();
+  - $Components = $user->getFunctionComponentsPrice(); - Возвращает цену каждого компонента
+  - $Component = $user->getFunctionComponentsPrice("MIN"); - Возвращает наименьшую стоимость среди всех компонентов
+
+**->getFunctionCanvasesPrice($function = null, $id = null);**
+- _Описание:_ Тоже самое, но с таблицей canvases_dealer_price
+
 # Примечание
 **$fields**
 - _Описание:_ Значения как в базе данных, в виде массива или объекта.
