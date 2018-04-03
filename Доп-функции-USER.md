@@ -15,13 +15,13 @@
 
 **->getComponentPrice($id = null);**
 - _Описание:_ Возвращает значения таблицы components_dealer_price + к user добавляет объект ->ComponentsPrice
-- _Возвращает:_ [['component_id'] => object ['user_id', 'component_id', 'value', 'type', 'android_id', 'change_time'], [...], ...]
+- _Возвращает:_ [['component_id'] => object ['user_id', 'component_id', 'price', 'value', 'type', 'android_id', 'change_time'], [...], ...]
 
 
 **->setComponentsPrice($fields, $component_id, $id = null);**
 - _Описание:_ Создает или изменяет строку таблицы components_dealer_price + к user добавляет объект ->ComponentsPrice
 - _Возвращает:_ Если успешно, то ->ComponentsPrice, иначе null
-- _Например:_ JFactory::getUser()->setComponentsPrice(["value" => 100, "type" => 1], 1);
+- _Например:_ JFactory::getUser()->setComponentsPrice(["price" = 50, "value" => 100, "type" => 1], 1);
 
 **->getCanvasesPrice($id = null);**
 
