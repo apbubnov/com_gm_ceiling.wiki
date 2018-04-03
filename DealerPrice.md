@@ -21,6 +21,7 @@
 
     $result = 0;
     $objectDealerPrice->value = floatval($objectDealerPrice->value);
+    $objectDealerPrice->price = floatval($objectDealerPrice->price);
     switch ($objectDealerPrice->type)
     {
         case 0: $result = $price; break;
